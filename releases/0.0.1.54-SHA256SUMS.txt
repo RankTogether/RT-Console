@@ -1,0 +1,4 @@
+2b6f035608e4c57671bb1ac58dc331c7c65766cfa9fa54dc6f88854a4a5855c9  rt-console_0.0.1.54_amd64.deb
+6ebbfceee980e2ce4cd55ad5cf858abcc15f6a4ded4b42e9ab4504e7e06ade7c  rt-console_0.0.1.54_android-arm64.apk
+9622ab3a0831332548674371ed36cdc2d5feed312de533f63ad5b9427d428df0  rt-console_0.0.1.54_windows-x64-portable.zip
+3db539f8ceb173e8d4c2f501bb3b5f083a3f50da67910cc57447037c2344b5fe  docs/USER_MANUAL.pdf
