@@ -1,0 +1,34 @@
+{
+  "version": "0.0.1.53",
+  "source_revision": "7da61846f98e7da77a33ea531f4c1f9866b94f9d",
+  "source_repository": "RankTogether/RT-Console-Private",
+  "product": {
+    "schema_version": 2,
+    "display_name": "RT Console",
+    "artifact_name": "rt-console"
+  },
+  "public_profile": "minimal-v1",
+  "user_manual": "docs/USER_MANUAL.pdf",
+  "artifacts": [
+    {
+      "name": "rt-console_0.0.1.53_amd64.deb",
+      "bytes": 82284652,
+      "sha256": "4414f795728c91a06f8995948c504de8758eb60be934455f719736db0942c33b"
+    },
+    {
+      "name": "rt-console_0.0.1.53_android-arm64.apk",
+      "bytes": 21636761,
+      "sha256": "f7b0fb6bb344939850aef166bbfcb5a301bab1c1f83218917af863889b3a611d"
+    },
+    {
+      "name": "rt-console_0.0.1.53_windows-x64-portable.zip",
+      "bytes": 36488339,
+      "sha256": "11d60b02cd7f8e00e6cee329f4a31f194f7a6fdd9ebd0b75ae533cd79610e617"
+    },
+    {
+      "name": "docs/USER_MANUAL.pdf",
+      "bytes": 14262057,
+      "sha256": "c95602a2f6cfbda17abab0fa165908e00eb055085cb34705ae853e4288aa5514"
+    }
+  ]
+}

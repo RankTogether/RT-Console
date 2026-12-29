@@ -4,14 +4,14 @@
 安装后只有一个应用图标，主窗口通过“设备 / 数据回放”切换，不再启动第二个播放器。
 Ubuntu / Windows / Android 构建与包校验通过；Windows 安装版和便携版均通过真实界面导入有效 MCAP、损坏文件报错、超过 4 GiB 偏移的稀疏 MCAP 及正常退出检查。`.21` 修复打开完成通知丢失导致进度停在 100% 的问题；稀疏文件检查不能替代现场原大文件的性能 / 内存验收。Android 手机回放和 Windows 现场无线仍待验，详见 [发布与边界](../README.md)。
 
-Ubuntu `.14` 已修正应用列表旧名称缓存，并保留窗口缩放时的页面与视频纹理。短暂失焦不暂停回放；真正隐藏时释放解码器，返回后补画面并保持暂停。Linux 默认使用 Skia/OpenGL；仅排查渲染问题时可用 `RT_CONSOLE_LINUX_RENDERER=impeller rtcamera-finder` 作对照。
+Ubuntu `.14` 已修正应用列表旧名称缓存，并保留窗口缩放时的页面与视频纹理。短暂失焦不暂停回放；真正隐藏时释放解码器，返回后补画面并保持暂停。Linux 默认使用 Skia/OpenGL；仅排查渲染问题时可用 `RT_CONSOLE_LINUX_RENDERER=impeller rt-console` 作对照。
 
 ## 使用
 
 1. 打开 **RT Console → 数据回放 → 打开 MCAP 文件**，选择电脑或手机上已下载的文件。
 2. “视频”默认单路大画面，有已知布局时点击头环图上的相机 0～5 选路；桌面也可主动切换多路。切路保持时间、播放状态和倍率，不改文件或实际录制集合。
 3. “IMU”选择 IMU 0 / 1 等文件中的来源，查看加速度和角速度 XYZ、单位、校正状态及固定传感器系向量；详情保留原始端口 / topic。曲线点可选，前后样本可逐条检查；IMU-only 文件也可使用。
-4. “时间”查看可复制的原始纳秒、当前窗口间隔 / 频率 / 重复 / 长间隔、源视频帧的 IMU 邻点，也可选择另一 IMU 比较。窗口可选 2 / 10 / 30 秒。
+4. “时间”查看可复制的原始纳秒、当前窗口间隔 / 频率 / 重复 / 长间隔、源视频帧的 IMU 邻点，也可选择另一 IMU 比较。窗口可选 20 / 100 / 200 / 500 / 1000 ms。
 
 默认选择可用名义 IMU 通道，允许主动切换校正通道，不混用两类来源。单位按文件显示，例如名义 `g / rad/s`、校正 `m/s² / rad/s`；无角速度或无 IMU 时明确显示缺失。向量图不是绝对姿态，不积分伪造轨迹。
 
@@ -27,12 +27,12 @@ Ubuntu `.14` 已修正应用列表旧名称缓存，并保留窗口缩放时的�
 兼容命令仍进入同一 RT Console 主窗口：
 
 ```bash
-rtcamera-finder --player /path/to/file.mcap
+rt-console --player /path/to/file.mcap
 rtcamera-player /path/to/file.mcap
 ```
 
 `rtcamera-player` 只是兼容启动脚本，没有单独图标 / 安装包。
-便携版使用 `./rtcamera_finder --player [路径]`，Windows 使用同目录 `rtcamera_finder.exe`。
+便携版使用 `./rt_console --player [路径]`，Windows 使用同目录 `rt_console.exe`。
 参数路径独立传入；`.mcap` 打开方式由用户选择，不覆盖其他默认程序。
 
 ## 时间读数如何解释
