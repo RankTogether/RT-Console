@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1.52",
+  "source_revision": "92891230593bfd35dbb680acdf3b76c2ea8c8db0",
+  "source_repository": "RankTogether/RT-Console-Private",
+  "product": {
+    "schema_version": 2,
+    "display_name": "RT Console",
+    "artifact_name": "rt-console"
+  },
+  "user_manual": "rt-console_0.0.1.52_user-manual.pdf"
+}
